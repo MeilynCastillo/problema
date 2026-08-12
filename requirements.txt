@@ -1,6 +1,2 @@
 streamlit
-Pillow
-numpy
-opencv-python-headless
-groq
-python-dotenv
+smtplib
